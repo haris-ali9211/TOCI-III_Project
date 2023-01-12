@@ -40,26 +40,26 @@ namespace TOCI_III_Project
         //    baseClass.CloseIt();
         //}
 
-        //[TestMethod]
-        //[TestCategory("RandomAddProduct")]
-        //public void Testcase_003()
-        //{
-        //    baseClass.SeleniumInit();
-        //    loginpage.LoginPositive(valid_user, valid_password);
-        //    productPage.RandomProductAdding(4);
-        //    baseClass.CloseIt();
-        //}
+        [TestMethod]
+        [TestCategory("RandomAddProduct")]
+        public void Testcase_003()
+        {
+            baseClass.SeleniumInit();
+            loginpage.LoginPositive(valid_user, valid_password);
+            productPage.RandomProductAdding(4);
+            baseClass.CloseIt();
+        }
 
-        //[TestMethod]
-        //[TestCategory("RandomRemoveProduct")]
-        //public void Testcase_004()
-        //{
-        //    baseClass.SeleniumInit();
-        //    loginpage.LoginPositive(valid_user, valid_password);
-        //    productPage.RandomProductAdding(4);
-        //    productPage.RandomProductRemoving();
-        //    baseClass.CloseIt();
-        //}
+        [TestMethod]
+        [TestCategory("RandomRemoveProduct")]
+        public void Testcase_004()
+        {
+            baseClass.SeleniumInit();
+            loginpage.LoginPositive(valid_user, valid_password);
+            productPage.RandomProductAdding(4);
+            productPage.RandomProductRemoving();
+            baseClass.CloseIt();
+        }
 
         [TestMethod]
         [TestCategory("ProductCartCheckingInDiffertUser")]
@@ -69,7 +69,18 @@ namespace TOCI_III_Project
             loginpage.LoginPositive(valid_user, valid_password);
             productPage.RandomProductAdding(4);
             productPage.ProductCartCheckingInDiffertUser();
-            //baseClass.CloseIt();
+            baseClass.CloseIt();
         }
+
+        //[TestMethod]
+        //[TestCategory("ProductsCheckAfterOrdering")]
+        //public void Testcase_006()
+        //{
+        //    baseClass.SeleniumInit();
+        //    loginpage.LoginPositive(valid_user, valid_password);
+        //    productPage.RandomProductAdding(4);
+        //    productPage.ProductCartCheckingInDiffertUser();
+        //    baseClass.CloseIt();
+        //}
     }
 }

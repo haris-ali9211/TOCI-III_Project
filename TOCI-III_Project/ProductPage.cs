@@ -1,4 +1,5 @@
-﻿using OpenQA.Selenium;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using OpenQA.Selenium;
 using System;
 using System.Collections.Generic;
 using System.IO.Pipes;
@@ -145,33 +146,46 @@ namespace TOCI_III_Project
 
         public void ProductCartCheckingInDiffertUser()
         {
+
             By goToCart = By.ClassName("shopping_cart_link");
             By menuBtn = By.Id("react-burger-menu-btn");
             By logOutBtn = By.XPath("//*[@id='logout_sidebar_link']");
 
+
             driver.FindElement(goToCart).Click();
+
+            int noOfProductForUser01 = 0, noOfProductForUser02 = 0;
+            IReadOnlyCollection<IWebElement> elementsUSer01, elementsUSer02;
+
+            List<string> elementsTextUser01 = new List<string>();
+            List<string> elementsTextUser02 = new List<string>();
 
             try
             {
                 By inventoryNames = By.XPath("//div[contains(@class,'inventory_item_name')]");
-                
-                IReadOnlyCollection<IWebElement> elements = driver.FindElements(inventoryNames);
 
-                Console.WriteLine("NUmber of product ==>"+" "+elements.Count);
-                int noOfProductForUser01 = elements.Count;
+                elementsUSer01 = driver.FindElements(inventoryNames);
+                foreach (IWebElement element in elementsUSer01)
+                {
+                    elementsTextUser01.Add(element.Text);
+                }
 
-                if (elements.Count > 0)
-                {
-                    Console.WriteLine("Inventory names:");
-                    foreach (IWebElement element in elements)
-                    {
-                        Console.WriteLine(element.Text);
-                    }
-                }
-                else
-                {
-                    Console.WriteLine("Inventory names are not found");
-                }
+                Console.WriteLine("User01 login");
+                Console.WriteLine("NUmber of product ==>" + " " + elementsUSer01.Count);
+                noOfProductForUser01 = elementsUSer01.Count;
+
+                //if (elements.Count > 0)
+                //{
+                //    Console.WriteLine("Inventory names:");
+                //    foreach (IWebElement element in elements)
+                //    {
+                //        Console.WriteLine(element.Text);
+                //    }
+                //}
+                //else
+                //{
+                //    Console.WriteLine("Inventory names are not found");
+                //}
             }
             catch (Exception ex)
             {
@@ -182,6 +196,74 @@ namespace TOCI_III_Project
             Thread.Sleep(5000);
             IWebElement button = driver.FindElement(logOutBtn);
             button.Click();
+
+            Console.WriteLine("User02 login");
+            LoginPage loginPage = new LoginPage();
+
+            string valid_user2 = "problem_user";
+            string valid_password2 = "secret_sauce";
+
+            loginPage.LoginPositive(valid_user2, valid_password2);
+
+
+            driver.FindElement(goToCart).Click();
+
+            try
+            {
+                By inventoryNames = By.XPath("//div[contains(@class,'inventory_item_name')]");
+
+                elementsUSer02 = driver.FindElements(inventoryNames);
+                foreach (IWebElement element in elementsUSer02)
+                {
+                    elementsTextUser02.Add(element.Text);
+                }
+
+                Console.WriteLine("NUmber of product ==>" + " " + elementsUSer02.Count);
+                noOfProductForUser02 = elementsUSer02.Count;
+
+                //if (elements.Count > 0)
+                //{
+                //    Console.WriteLine("Inventory names:");
+                //    foreach (IWebElement element in elements)
+                //    {
+                //        Console.WriteLine(element.Text);
+                //    }
+                //}
+                //else
+                //{
+                //    Console.WriteLine("Inventory names are not found");
+                //}
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Test method threw exception: " + ex.ToString());
+            }
+
+            Assert.AreEqual(noOfProductForUser01, noOfProductForUser02, "TestCase Pass as different user have different Products in cart");
+
+            if (elementsTextUser01.SequenceEqual(elementsTextUser02))
+            {
+                Console.WriteLine("The two collections are equal.");
+            }
+            else
+            {
+                Console.WriteLine("The two collections are not equal.");
+            }
+        }
+
+        public void ProductsCheckAfterOrdering()
+        {
+            By goToCart = By.ClassName("shopping_cart_link");
+            By checkout = By.Name("checkout");
+            By firstname = By.Id("first-name");
+            By lastname = By.Id("last-name");
+            By postalcode = By.Id("postal-code");
+            By finish = By.Id("finish");
+            By back-to-products= By.Id("back-to-products");
+
+
+
+            By goToCart = By.ClassName("shopping_cart_link");
         }
     }
 }
