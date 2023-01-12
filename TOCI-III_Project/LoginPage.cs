@@ -49,7 +49,7 @@ namespace TOCI_III_Project
             driver.FindElement(loginBtn).Click();
             string actualText = driver.Url;
             Assert.AreEqual(actualText, "https://www.saucedemo.com/inventory.html");
-            Console.WriteLine("Login Successfull");
+            Console.WriteLine("*Login Successfull");
         }
 
         //public void LoginNegative(string email, string password, string Pin)

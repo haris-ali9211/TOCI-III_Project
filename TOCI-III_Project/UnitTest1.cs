@@ -20,22 +20,56 @@ namespace TOCI_III_Project
 
         string locked_out_user = "locked_out_user";
 
+        //[TestMethod]
+        //[TestCategory("Login_Positive")]
+        //public void TestCase_001()
+        //{
+        //    baseClass.SeleniumInit();
+        //    loginpage.LoginPositive(valid_user, valid_password);
+        //    baseClass.CloseIt();
+        //}
+
+        //[TestMethod]
+        //[TestCategory("Prodict_Adding")]
+        //public void TestCase_002()
+        //{
+        //    baseClass.SeleniumInit();
+        //    loginpage.LoginPositive(valid_user, valid_password);
+        //    baseClass.SeleniumInit();
+        //    productPage.CheckProduct();
+        //    baseClass.CloseIt();
+        //}
+
+        //[TestMethod]
+        //[TestCategory("RandomAddProduct")]
+        //public void Testcase_003()
+        //{
+        //    baseClass.SeleniumInit();
+        //    loginpage.LoginPositive(valid_user, valid_password);
+        //    productPage.RandomProductAdding(4);
+        //    baseClass.CloseIt();
+        //}
+
+        //[TestMethod]
+        //[TestCategory("RandomRemoveProduct")]
+        //public void Testcase_004()
+        //{
+        //    baseClass.SeleniumInit();
+        //    loginpage.LoginPositive(valid_user, valid_password);
+        //    productPage.RandomProductAdding(4);
+        //    productPage.RandomProductRemoving();
+        //    baseClass.CloseIt();
+        //}
+
         [TestMethod]
-        [TestCategory("Login_Positive")]
-        public void TestCase_001()
+        [TestCategory("ProductCartCheckingInDiffertUser")]
+        public void Testcase_005()
         {
             baseClass.SeleniumInit();
             loginpage.LoginPositive(valid_user, valid_password);
+            productPage.RandomProductAdding(4);
+            productPage.ProductCartCheckingInDiffertUser();
             //baseClass.CloseIt();
-
-        }
-
-        [TestMethod]
-        [TestCategory("Prodict_Adding")]
-        public void TestCase_002()  
-        {
-            //baseClass.SeleniumInit();
-            productPage.AddProduct();
         }
     }
 }
