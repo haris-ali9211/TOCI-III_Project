@@ -42,8 +42,9 @@ namespace TOCI_III_Project
 
         [TestMethod]
         [TestCategory("RandomAddProduct")]
-        public void Testcase_003()
+        public void Testcase_001()
         {
+            Console.WriteLine("RandomAddProduct");
             baseClass.SeleniumInit();
             loginpage.LoginPositive(valid_user, valid_password);
             productPage.RandomProductAdding(4);
@@ -52,8 +53,9 @@ namespace TOCI_III_Project
 
         [TestMethod]
         [TestCategory("RandomRemoveProduct")]
-        public void Testcase_004()
+        public void Testcase_002()
         {
+            Console.WriteLine("RandomRemoveProduct");
             baseClass.SeleniumInit();
             loginpage.LoginPositive(valid_user, valid_password);
             productPage.RandomProductAdding(4);
@@ -63,8 +65,9 @@ namespace TOCI_III_Project
 
         [TestMethod]
         [TestCategory("ProductCartCheckingInDiffertUser")]
-        public void Testcase_005()
+        public void Testcase_003()
         {
+            Console.WriteLine("ProductCartCheckingInDiffertUser ");
             baseClass.SeleniumInit();
             loginpage.LoginPositive(valid_user, valid_password);
             productPage.RandomProductAdding(4);
@@ -72,15 +75,50 @@ namespace TOCI_III_Project
             baseClass.CloseIt();
         }
 
-        //[TestMethod]
-        //[TestCategory("ProductsCheckAfterOrdering")]
-        //public void Testcase_006()
-        //{
-        //    baseClass.SeleniumInit();
-        //    loginpage.LoginPositive(valid_user, valid_password);
-        //    productPage.RandomProductAdding(4);
-        //    productPage.ProductCartCheckingInDiffertUser();
-        //    baseClass.CloseIt();
-        //}
+        [TestMethod]
+        [TestCategory("ProductsCheckAfterOrdering")]
+        public void Testcase_004()
+        {
+            Console.WriteLine("ProductsCheckAfterOrdering");
+            baseClass.SeleniumInit();
+            loginpage.LoginPositive(valid_user, valid_password);
+            productPage.RandomProductAdding(4);
+            productPage.ProductsCheckAfterOrdering("haris", "ali", "32342");
+            baseClass.CloseIt();
+        }
+
+        [TestMethod]
+        [TestCategory("FormatingOfProductFromA_Z")]
+        public void Testcase_005()
+        {
+            Console.WriteLine("FormatingOfProductFromA_Z");
+            baseClass.SeleniumInit();
+            loginpage.LoginPositive(valid_user, valid_password);
+            productPage.FormatingOfProductFromA_Z();
+            baseClass.CloseIt();
+        }
+
+        [TestMethod]
+        [TestCategory("FormatingOfProductFromZ_A")]
+        public void Testcase_006()
+        {
+            Console.WriteLine("FormatingOfProductFromZ_A");
+            baseClass.SeleniumInit();
+            loginpage.LoginPositive(valid_user, valid_password);
+            productPage.FormatingOfProductFromZ_A();
+            baseClass.CloseIt();
+        }
+
+        [TestMethod]
+        [TestCategory("FormatingOfProductByPriceHightoLow")]
+        public void Testcase_007()
+        {
+            Console.WriteLine("FormatingOfProductByPriceHightoLow");
+            baseClass.SeleniumInit();
+            loginpage.LoginPositive(valid_user, valid_password);
+            productPage.FormatingOfProductByPriceHightoLow();
+            baseClass.CloseIt();
+        }
+
     }
 }
