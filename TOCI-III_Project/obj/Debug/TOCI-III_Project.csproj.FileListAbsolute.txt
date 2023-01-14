@@ -38,3 +38,23 @@ D:\GitHub\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.csproj.Co
 D:\GitHub\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.csproj.CopyComplete
 D:\GitHub\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.dll
 D:\GitHub\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.pdb
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\selenium-manager\linux\selenium-manager
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\selenium-manager\macos\selenium-manager
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\selenium-manager\windows\selenium-manager.exe
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\TOCI-III_Project.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\TOCI-III_Project.pdb
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\SeleniumExtras.WaitHelpers.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\WebDriver.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.csproj.AssemblyReference.cache
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.csproj.CoreCompileInputs.cache
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.csproj.CopyComplete
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.dll
+E:\UBIT\TOCI-Software Testing\haris\TOCI-III_Project\TOCI-III_Project\obj\Debug\TOCI-III_Project.pdb
